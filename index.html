@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Glassmorphic Landing Page</title>
+<style>
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  background: #0d0d0d;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* ---------- GLOBAL ---------- */
+section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.2);
+}
+
+/* Neon glow helper */
+.neon-text {
+  color: #0ff;
+  text-shadow: 0 0 5px #0ff, 0 0 15px #0ff, 0 0 25px #0ff;
+}
+.neon-pink {
+  color: #ff00ff;
+  text-shadow: 0 0 5px #ff00ff, 0 0 15px #ff00ff, 0 0 25px #ff00ff;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+.hero .cta {
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #0ff, #ff00ff);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 15px #0ff, 0 0 30px #ff00ff;
+  transition: transform 0.2s ease;
+}
+.hero .cta:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- FEATURES ---------- */
+.features {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.feature-card {
+  padding: 20px;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+.feature-card:hover {
+  box-shadow: 0 0 20px #0ff, 0 0 40px #ff00ff;
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.testimonials {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.testimonial {
+  padding: 20px;
+  border-radius: 20px;
+  font-style: italic;
+}
+
+/* ---------- GALLERY ---------- */
+.gallery {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  border: 2px solid #0ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #0ff, 0 0 40px #ff00ff;
+}
+
+/* ---------- PRICING ---------- */
+.pricing {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.price-card {
+  padding: 30px 20px;
+  text-align: center;
+}
+.popular {
+  box-shadow: 0 0 25px #ff00ff, 0 0 50px #0ff;
+}
+
+/* ---------- CTA BANNER ---------- */
+.cta-banner {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(90deg, rgba(0,255,255,0.1), rgba(255,0,255,0.1));
+  border-radius: 20px;
+}
+.cta-banner button {
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  background: linear-gradient(90deg, #0ff, #ff00ff);
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 0 15px #0ff, 0 0 30px #ff00ff;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="neon-text">Your Neon Glassmorphic Landing</h1>
+  <p>Ultra-modern, glowing, and ready to convert visitors into fans.</p>
+  <button class="cta">Get Started</button>
+</section>
+
+<!-- FEATURES -->
+<section>
+  <h2 class="neon-pink" style="text-align:center;margin-bottom:40px;">Features</h2>
+  <div class="features">
+    <div class="glass feature-card">
+      <h3>Fast</h3>
+      <p>Lightning speed performance for a smooth user experience.</p>
+    </div>
+    <div class="glass feature-card">
+      <h3>Responsive</h3>
+      <p>Perfectly adapts to any device, large or small.</p>
+    </div>
+    <div class="glass feature-card">
+      <h3>Interactive</h3>
+      <p>Subtle animations keep visitors engaged without distraction.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <h2 class="neon-text" style="text-align:center;margin-bottom:40px;">What People Say</h2>
+  <div class="testimonials">
+    <div class="glass testimonial">"This site blew my mind. Gorgeous and fast!" – Alex</div>
+    <div class="glass testimonial">"It’s like the future of the web, today." – Jamie</div>
+    <div class="glass testimonial">"The glowing UI made me hit that CTA instantly." – Riley</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <h2 class="neon-pink" style="text-align:center;margin-bottom:40px;">Gallery</h2>
+  <div class="gallery">
+    <img src="https://via.placeholder.com/300x200" alt="">
+    <img src="https://via.placeholder.com/300x200" alt="">
+    <img src="https://via.placeholder.com/300x200" alt="">
+    <img src="https://via.placeholder.com/300x200" alt="">
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <h2 class="neon-text" style="text-align:center;margin-bottom:40px;">Pricing</h2>
+  <div class="pricing">
+    <div class="glass price-card">
+      <h3>Basic</h3>
+      <p>$9/month</p>
+    </div>
+    <div class="glass price-card popular">
+      <h3>Pro</h3>
+      <p>$19/month</p>
+    </div>
+    <div class="glass price-card">
+      <h3>Enterprise</h3>
+      <p>$49/month</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner glass">
+  <h2 class="neon-pink">Ready to Glow?</h2>
+  <p>Join now and make your brand unforgettable.</p>
+  <button>Join Now</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 Neon Glass Landing. All rights reserved.
+</footer>
+
+</body>
+</html>
